@@ -1,0 +1,6 @@
+{
+  "name": "AI Impact on Students: Academic Performance & Burnout Predictor",
+  "description": "A high-fidelity educational analytics dashboard and predictive modeling platform exploring the impact of generative AI usage on student GPA and academic burnout risk.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
